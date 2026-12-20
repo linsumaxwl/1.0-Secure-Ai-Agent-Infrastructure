@@ -1,6 +1,6 @@
 # 1.0 — Secure AI Agent Infrastructure
 
-[![tests](https://github.com/evelyyyyynnnnn/1.0-Secure-Ai-Agent-Infrastructure/actions/workflows/tests.yml/badge.svg)](https://github.com/evelyyyyynnnnn/1.0-Secure-Ai-Agent-Infrastructure/actions/workflows/tests.yml)
+[![tests](https://github.com/linsumaxwl/1.0-Secure-Ai-Agent-Infrastructure/actions/workflows/tests.yml/badge.svg)](https://github.com/linsumaxwl/1.0-Secure-Ai-Agent-Infrastructure/actions/workflows/tests.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24094759.svg)](https://doi.org/10.5281/zenodo.24094759)
 
 Reproducible research prototypes for one question: **can an autonomous agent be
@@ -95,7 +95,6 @@ Both views are reported and neither was tuned.
 ├── 1-agent-verification-harness/
 ├── 2-chaintrust-bench/
 ├── 3-llm-audit-agent/
-├── 4-future/                     # collaboration proposal + a runnable skeleton
 ├── historical-archive/           # earlier work, kept readable, not cited
 └── scripts/
 ```
@@ -115,9 +114,13 @@ what re-fetching the BLS releases requires. The audit agent fetches nothing of
 its own; it scores against ChainTrust-Bench's corpus and inherits that
 manifest. Each project's `data/README.md` states which of these it is.
 
-[`4-future/`](4-future/) holds a research collaboration proposal and a runnable
-Direction-1 skeleton (agent-skill and MCP supply-chain screening). It is
-outreach-stage material, not an implemented result, and its own README says so.
+[`4-future/`](https://github.com/linsumaxwl/holding-for-niw/tree/main/1.0-Secure-Ai-Agent-Infrastructure/4-future/) holds a research collaboration proposal and a
+runnable Direction-1 skeleton (agent-skill and MCP supply-chain screening). It
+is outreach-stage material, not an implemented result, and its own README says
+so. It moved to
+[linsumaxwl/holding-for-niw](https://github.com/linsumaxwl/holding-for-niw) on
+2026-12-20 — unchanged, and under this repository's name there, which is why
+the numbering above skips 4.
 
 ## Ground rules
 

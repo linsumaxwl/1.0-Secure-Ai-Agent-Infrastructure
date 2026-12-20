@@ -22,7 +22,7 @@
 # =============================================================================
 set -uo pipefail
 
-GH="${GH:-https://github.com/evelyyyyynnnnn}"
+GH="${GH:-https://github.com/linsumaxwl}"
 REPOS=(
   1.0-Secure-Ai-Agent-Infrastructure
   2.0-Healthcare-Ai-Systems
